@@ -1,0 +1,17 @@
+# Segurança, LGPD e auditoria — Social-IA
+
+**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura.
+
+- Autenticação forte, autorização por perfil e menor privilégio.
+- Matriz de dados pessoais: finalidade, base legal, minimização, retenção e descarte.
+- Trilha de auditoria de ações administrativas relevantes: autoria, data/hora, antes/depois.
+- IA apenas como apoio; decisão administrativa é de agente público responsável. apoio à organização documental e busca de informações, sem pontuar, classificar ou decidir automaticamente sobre pessoas ou famílias.
+- Registro de acessos a dados pessoais e exportações.
+- Avaliação de impacto à proteção de dados (RIPD) quando aplicável, antes da implantação.
+
+**Privacidade:** dados socioassistenciais exigem controles reforçados e acesso estritamente necessário.
+
+---
+
+**BRASMASTER**
+<!-- Rodapé institucional exigido em todos os sistemas. CNPJ e contato: a inserir após confirmação — não inventar. -->
